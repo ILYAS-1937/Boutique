@@ -13,4 +13,4 @@ Route::get('/a-propos', function () {
 });
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::get('/produits', [ProduitController::class, 'index'])->name('produits.index');
-Route::get('/produits/{id}', [ProduitController::class, 'show'])->name('produits.show');
+Route::get('/produits/{produit}', [ProduitController::class, 'show'])->name('produits.show');   
